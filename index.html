@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, viewport-fit=cover">
+    <title>Invitación 15 Jade</title>
+
+    <!-- FUENTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;500&family=Great+Vibes&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- REPRODUCTOR DE AUDIO -->
+    <audio id="bg-music" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- DESTELLOS DEL FONDO -->
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+
+    <!-- PANTALLA DE BIENVENIDA (SOLUCIÓN AUDIO) -->
+    <div id="welcome-screen" class="welcome-overlay">
+        <div class="welcome-content">
+            <div class="welcome-initials">JADE</div>
+            <button class="welcome-btn" onclick="ingresarInvitacion()">Abrir Invitación 🎵</button>
+        </div>
+    </div>
+
+    <!-- CELULAR CONTAINER -->
+    <div class="phone-container">
+
+        <!-- DECORACIONES DE FONDO -->
+        <div class="martini"></div>
+        <div class="martini martini-right"></div>
+        <div class="martini martini-bottom-left"></div>
+        <div class="floating-particles"></div>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <div class="content">
+
+            <div class="te-invito">
+                Te invito para celebrar mi
+            </div>
+
+            <div class="birthday">
+                Birthday
+            </div>
+
+            <div class="age-15">
+                15
+            </div>
+
+            <div class="jade-name">
+                Jade
+            </div>
+
+            <!-- CUENTA REGRESIVA Y BOTÓN -->
+            <div class="countdown-container">
+                <p class="countdown-title">Faltan:</p>
+                <div class="countdown-grid">
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="days">00</span>
+                        <span class="countdown-label">Días</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="hours">00</span>
+                        <span class="countdown-label">Hs</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="minutes">00</span>
+                        <span class="countdown-label">Min</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BOTÓN EFECTO CRISTAL CON LA DIRECCIÓN REAL -->
+            <div class="button-container">
+                <a href="https://maps.google.com/?q=Av.+Pte.+J.+D.+Peron+4263,+Jose+C.+Paz,+Buenos+Aires" target="_blank" class="btn-invitacion">
+                    Ver Ubicación
+                </a>
+            </div>
+
+            <!-- CÓDIGO DE VESTIMENTA -->
+            <div class="dress-code">Vestimenta : Elegante Sport</div>
+
+            <!-- ANOTADOR DE PRESENTES -->
+            <section class="seccion-anotador">
+                <h3>Anotador de Presentes</h3>
+                
+                <form action="TU_LINK_DE_FORMS" method="POST" target="_blank" class="form-presente">
+                    
+                    <div class="input-grupo">
+                        <label>Nombre y Apellido:</label>
+                        <input type="text" name="entry.XXXXXX" placeholder="Ej: Tu Nombre" required>
+                    </div>
+                    
+                    <div class="input-grupo">
+                        <label>¿Venís a la fiesta?</label>
+                        <select name="entry.YYYYYY" required>
+                            <option value="" disabled selected>Elegí una opción</option>
+                            <option value="Sí">¡Obvio que sí! 🎉</option>
+                            <option value="No">No puedo ir 😔</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit" class="btn-confirmar">
+                        Confirmar asistencia
+                    </button>
+                    
+                </form>
+            </section>
+
+        </div> <!-- /content -->
+
+    </div> <!-- /phone-container -->
+
+    <!-- LÓGICA DE JAVASCRIPT UNIFICADA -->
+    <script>
+        // ==========================================
+        // 1. CONTROL DE INGRESO Y REPRODUCCIÓN (MÉTODO EFECTIVO)
+        // ==========================================
+        function ingresarInvitacion() {
+            const audio = document.getElementById('bg-music');
+            const welcomeScreen = document.getElementById('welcome-screen');
+            
+            // Intentamos arrancar el audio (Garantizado porque viene de un click real)
+            if (audio) {
+                audio.play().catch(err => console.log("Error al reproducir:", err));
+            }
+            
+            // Desvanecemos la pantalla de bienvenida
+            if (welcomeScreen) {
+                welcomeScreen.classList.add('fade-out');
+            }
+        }
+
+        // ==========================================
+        // 2. CONTROL DE LA CUENTA REGRESIVA (CORREGIDO)
+        // ==========================================
+        const fechaEvento = new Date(2027, 0, 16, 21, 0, 0).getTime();
+
+        const actualizador = setInterval(function() {
+            const ahora = new Date().getTime();
+            const distancia = fechaEvento - ahora;
+
+            const calculoDias = Math.floor(distancia / (1000 * 60 * 60 * 24));
+            const calculoHoras = Math.floor((distancia % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const calculoMinutos = Math.floor((distancia % (1000 * 60 * 60)) / (1000 * 60));
+
+            if (distancia > 0) {
+                document.getElementById("days").innerHTML = calculoDias < 10 ? "0" + calculoDias : calculoDias;
+                document.getElementById("hours").innerHTML = calculoHoras < 10 ? "0" + calculoHoras : calculoHoras;
+                document.getElementById("minutes").innerHTML = calculoMinutos < 10 ? "0" + calculoMinutos : calculoMinutos;
+            } else {
+                clearInterval(actualizador);
+                document.getElementById("days").innerHTML = "00";
+                document.getElementById("hours").innerHTML = "00";
+                document.getElementById("minutes").innerHTML = "00";
+            }
+        }, 1000);
+    </script>
+</body>
+</html>
