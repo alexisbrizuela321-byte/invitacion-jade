@@ -93,31 +93,113 @@
             <div class="dress-code">Vestimenta : Elegante Sport</div>
 
             <!-- ANOTADOR DE PRESENTES -->
-            <section class="seccion-anotador">
-                <h3>Anotador de Presentes</h3>
-                
-                <form action="TU_LINK_DE_FORMS" method="POST" target="_blank" class="form-presente">
+            <!-- SECCIÓN ANOTADOR ESTILO PREMIUM -->
+<section class="seccion-anotador">
+    <div class="card-glow"></div>
+    <h3 class="titulo-seccion">Anotador de Presentes</h3>
+    <p class="subtitulo-seccion">Buscá tu grupo en la lista para confirmar asistencia</p>
+    
+    <form action="TU_LINK_DE_FORMS" method="POST" target="_blank" class="form-presente">
+        
+        <!-- CAMPO SELECCIÓN DE GRUPO -->
+        <div class="input-grupo">
+            <label for="invitado-select" class="custom-label">
+                <span class="label-icon">✦</span> Grupo Invitado
+            </label>
+            <div class="select-wrapper">
+                <select name="entry.XXXXXX" id="invitado-select" class="select-custom" required>
+                    <option value="" disabled selected>Toca para buscar tu grupo...</option>
                     
-                    <div class="input-grupo">
-                        <label>Nombre y Apellido:</label>
-                        <input type="text" name="entry.XXXXXX" placeholder="Ej: Tu Nombre" required>
-                    </div>
-                    
-                    <div class="input-grupo">
-                        <label>¿Venís a la fiesta?</label>
-                        <select name="entry.YYYYYY" required>
-                            <option value="" disabled selected>Elegí una opción</option>
-                            <option value="Sí">¡Obvio que sí! 🎉</option>
-                            <option value="No">No puedo ir 😔</option>
-                        </select>
-                    </div>
-                    
-                    <button type="submit" class="btn-confirmar">
-                        Confirmar asistencia
-                    </button>
-                    
-                </form>
-            </section>
+                    <option value="Grupo 1: Noelia Aguinagalde, Tiziano Aguinagalde, Juan Ignacio Martinez, Rene Martinez, Ludmila Suarez">
+                        Grupo 1 — Noelia Aguinagalde, Tiziano Aguinagalde, Juan Ignacio Martinez, Rene Martinez, Ludmila Suarez
+                    </option>
+
+                    <option value="Grupo 2: Carolina Barrionuevo, Mariano Gonzebat, Thomas Gonzebat, Yoselin Gonzebat">
+                        Grupo 2 — Carolina Barrionuevo, Mariano Gonzebat, Thomas Gonzebat, Yoselin Gonzebat
+                    </option>
+
+                    <option value="Grupo 3: Esteban Bett, Fidelina Martinez">
+                        Grupo 3 — Esteban Bett, Fidelina Martinez
+                    </option>
+
+                    <option value="Grupo 4: Daniel Boroski, Rosario Boroski, Alicia Mora">
+                        Grupo 4 — Daniel Boroski, Rosario Boroski, Alicia Mora
+                    </option>
+
+                    <option value="Grupo 5: Alan Brizuela, Alberto Brizuela, Alexis Brizuela, Gianella Brizuela, Gloria Martinez, Camila Mattos, Agustina Peña, Nicolas Ramos">
+                        Grupo 5 — Alan Brizuela, Alberto Brizuela, Alexis Brizuela, Gianella Brizuela, Gloria Martinez, Camila Mattos, Agustina Peña, Nicolas Ramos
+                    </option>
+
+                    <option value="Grupo 6: Romina Eckerdt, Madai Machado, Benjamín Piela, Gustavo Piela">
+                        Grupo 6 — Romina Eckerdt, Madai Machado, Benjamín Piela, Gustavo Piela
+                    </option>
+
+                    <option value="Grupo 7: Evangelina Eckerdt, Melina Leiva">
+                        Grupo 7 — Evangelina Eckerdt, Melina Leiva
+                    </option>
+
+                    <option value="Grupo 8: Viviana Eckerdt, Nahuel Mora, Juan Talotta, Macarena Talotta, Micaela Talotta">
+                        Grupo 8 — Viviana Eckerdt, Nahuel Mora, Juan Talotta, Macarena Talotta, Micaela Talotta
+                    </option>
+
+                    <option value="Grupo 9: Ariel Escobar, Eduardo Escobar, Luana Escobar, Graciela Martinez">
+                        Grupo 9 — Ariel Escobar, Eduardo Escobar, Luana Escobar, Graciela Martinez
+                    </option>
+
+                    <option value="Grupo 10: Melani Fretes, Agustin Martinez, Luciano Martinez, Alma Obregon, Juan Obregon, Carmen Zurita">
+                        Grupo 10 — Melani Fretes, Agustin Martinez, Luciano Martinez, Alma Obregon, Juan Obregon, Carmen Zurita
+                    </option>
+
+                    <option value="Grupo 11: Deivi Gavilan, Leandro Gavilan, Maia Gavilan, Mateo Gavilan, Roxana Pulcinelli, Carina Quispe">
+                        Grupo 11 — Deivi Gavilan, Leandro Gavilan, Maia Gavilan, Mateo Gavilan, Roxana Pulcinelli, Carina Quispe
+                    </option>
+
+                    <option value="Grupo 12: Laura Gonzebat, Facundo Lezcano, Martina Lezcano, Valentina Lezcano">
+                        Grupo 12 — Laura Gonzebat, Facundo Lezcano, Martina Lezcano, Valentina Lezcano
+                    </option>
+
+                    <option value="Grupo 13: Matilde Gonzebat">
+                        Grupo 13 — Matilde Gonzebat
+                    </option>
+
+                    <option value="Grupo 14: Carlos Martinez, Jazmin Martinez, Rocio Martinez, Paola Pulcinelli">
+                        Grupo 14 — Carlos Martinez, Jazmin Martinez, Rocio Martinez, Paola Pulcinelli
+                    </option>
+
+                    <option value="Grupo 15: Francisca Martinez, Alberto Paz, Anabella Paz, Leandro Paz, Sofia Paz">
+                        Grupo 15 — Francisca Martinez, Alberto Paz, Anabella Paz, Leandro Paz, Sofia Paz
+                    </option>
+
+                    <option value="Grupo 16: Camila Rodrigues, Graciela Rodrigues, Daniel Vera">
+                        Grupo 16 — Camila Rodrigues, Graciela Rodrigues, Daniel Vera
+                    </option>
+                </select>
+                <div class="select-arrow">▼</div>
+            </div>
+        </div>
+        
+        <!-- CAMPO ASISTENCIA -->
+        <div class="input-grupo">
+            <label for="asistencia-select" class="custom-label">
+                <span class="label-icon">✦</span> ¿Nos acompañan?
+            </label>
+            <div class="select-wrapper">
+                <select name="entry.YYYYYY" id="asistencia-select" class="select-custom" required>
+                    <option value="" disabled selected>Seleccioná una opción...</option>
+                    <option value="Sí">¡Obvio que sí! 🎉</option>
+                    <option value="No">No podemos ir 😔</option>
+                </select>
+                <div class="select-arrow">▼</div>
+            </div>
+        </div>
+        
+        <!-- BOTÓN DE CONFIRMACIÓN -->
+        <button type="submit" class="btn-confirmar-glow">
+            <span>Confirmar Asistencia</span>
+        </button>
+        
+    </form>
+</section>
 
         </div> <!-- /content -->
 
